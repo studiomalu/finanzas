@@ -24,7 +24,7 @@ function compu(...dentro) {
     s("rect", { x: 100, y: 170, width: 60, height: 14, fill: "#4a4a46" }), s("rect", { x: 80, y: 184, width: 100, height: 6, rx: 3, fill: "#4a4a46" }),
     ...dentro);
 }
-const barraNav = (y, txt = "mazsoluciones.com.ar/finanzas") => [s("rect", { x: 70, y, width: 120, height: 14, rx: 7, fill: GRIS }), texto(130, y + 9.5, txt, { tam: 6 })];
+const barraNav = (y, txt = "studiomalu.com.ar/finanzas") => [s("rect", { x: 70, y, width: 120, height: 14, rx: 7, fill: GRIS }), texto(130, y + 9.5, txt, { tam: 6 })];
 const hojaMenu = (items, marcado) => [
   s("rect", { x: 66, y: 120, width: 128, height: 90, rx: 10, fill: "#2b2b2e" }),
   ...items.map((t, i) => [
@@ -52,7 +52,7 @@ const appMini = (boton, marcar = true, conNav = false, tocar = false) => {
 // ---------- guías ----------
 export const GUIAS = {
   iphone: { titulo: "Instalar en iPhone", pasos: [
-    ["Abrí el link en Safari", "El que te pasaron: mazsoluciones.com.ar/finanzas.", () => telefono(...barraNav(26), ...appMini("Empezar", false, true))],
+    ["Abrí el link en Safari", "El que te pasaron: studiomalu.com.ar/finanzas.", () => telefono(...barraNav(26), ...appMini("Empezar", false, true))],
     ["Tocá Compartir", "Es el cuadradito con una flecha para arriba, abajo de todo.", () => telefono(...barraNav(26), ...appMini("Empezar", false, true),
       s("rect", { x: 66, y: 186, width: 128, height: 22, fill: "#2b2b2e" }),
       s("path", { d: "M124 202 h12 v-8 M130 190 v10 M126 193 l4 -4 l4 4", stroke: AZUL, "stroke-width": 1.6, fill: "none" }), toque(130, 196))],
@@ -61,17 +61,17 @@ export const GUIAS = {
   ]},
   android: { titulo: "Instalar en Android", pasos: [
     ["Abrí el link en Chrome", "El navegador que ya viene en el celu.", () => telefono(...barraNav(26), ...appMini("Empezar", false, true))],
-    ["Tocá los tres puntitos ⋮", "Arriba a la derecha.", () => telefono(...barraNav(26, "mazsoluciones.com.ar/fin…"), ...appMini("Empezar", false, true),
+    ["Tocá los tres puntitos ⋮", "Arriba a la derecha.", () => telefono(...barraNav(26, "studiomalu.com.ar/fin…"), ...appMini("Empezar", false, true),
       ...[0, 1, 2].map(i => s("circle", { cx: 182, cy: 28 + i * 5, r: 1.6, fill: CLARO })), toque(182, 33))],
     ["\"Instalar app\"", "A veces dice \"Agregar a pantalla principal\". Después tocá \"Instalar\".", () => telefono(...hojaMenu(["Nueva pestaña", "Compartir", "Instalar app", "Configuración"], 2))],
     ["¡Listo!", "Te queda el ícono de Finanzas en el celu.", () => telefono(...pantallaInicio(), toque(130, 84, "#fff"))],
   ]},
   compu: { titulo: "Instalar en la compu", pasos: [
     ["Abrí el link", "En Windows con Edge (ya viene instalado). En Mac con Safari. También sirve Chrome.", () => compu(
-      s("rect", { x: 30, y: 26, width: 200, height: 14, rx: 7, fill: GRIS }), texto(110, 36, "mazsoluciones.com.ar/finanzas", { tam: 7 }),
+      s("rect", { x: 30, y: 26, width: 200, height: 14, rx: 7, fill: GRIS }), texto(110, 36, "studiomalu.com.ar/finanzas", { tam: 7 }),
       icono(110, 70, 40), texto(130, 130, "Finanzas", { tam: 9, peso: 700 }))],
     ["Instalala", "Windows (Edge): ⋯ → Aplicaciones → Instalar. Mac (Safari): Archivo → Agregar al Dock. Chrome: el ícono de pantallita en la barra.", () => compu(
-      s("rect", { x: 30, y: 26, width: 200, height: 14, rx: 7, fill: GRIS }), texto(110, 36, "mazsoluciones.com.ar/finanzas", { tam: 7 }),
+      s("rect", { x: 30, y: 26, width: 200, height: 14, rx: 7, fill: GRIS }), texto(110, 36, "studiomalu.com.ar/finanzas", { tam: 7 }),
       s("rect", { x: 126, y: 44, width: 108, height: 50, rx: 6, fill: "#2b2b2e" }),
       s("rect", { x: 130, y: 64, width: 100, height: 14, rx: 4, fill: "rgba(57,135,229,.35)" }), texto(134, 58, "Aplicaciones", { tam: 6.5, ancla: "start" }),
       texto(134, 74, "Instalar Finanzas", { tam: 6.5, peso: 600, ancla: "start" }), toque(220, 71))],

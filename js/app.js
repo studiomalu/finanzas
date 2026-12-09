@@ -425,7 +425,7 @@ function vistaAjustes() {
           h("li", {}, h("a", { href: "privacidad.html", class: "link" }, "Política de privacidad"))),
         h("button", { class: "btn peligro", onclick: borrarTodo }, "Borrar todos mis datos de este aparato")),
       h("p", { class: "pie" }, "Finanzas v" + VERSION + " · hecha por ",
-        h("a", { href: "https://mazsoluciones.com.ar", target: "_blank", rel: "noopener" }, "MAZ Soluciones Inteligentes"), " · gratis")),
+        h("a", { href: "https://studiomalu.com.ar", target: "_blank", rel: "noopener" }, "MAZ Soluciones Inteligentes"), " · gratis")),
   ];
 }
 
